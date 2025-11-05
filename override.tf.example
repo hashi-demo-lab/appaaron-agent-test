@@ -1,0 +1,12 @@
+# HCP Terraform cloud backend configuration for testing
+# This file is for reference only and should be copied to override.tf for local testing
+# The override.tf file is gitignored to prevent accidental commits
+terraform {
+  cloud {
+    organization = "hashi-demos-apj"
+    workspaces {
+      name    = "sandbox_appaaron-agent-test"
+      project = "sandbox"
+    }
+  }
+}
